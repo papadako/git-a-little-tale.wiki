@@ -33,3 +33,5 @@ Linus talking about git https://www.youtube.com/watch?v=idLyobOhtO4
 https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf
 
 http://zrusin.blogspot.gr/2007/09/git-cheat-sheet.html ![](http://byte.kde.org/~zrusin/git/git-cheat-sheet-medium.png)
+
+http://www.git-tower.com/blog/git-cheat-sheet/ ![](http://www.git-tower.com/blog/content/posts/54-git-cheat-sheet/git-cheat-sheet-large01.png)
