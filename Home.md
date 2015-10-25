@@ -1,0 +1,33 @@
+Welcome to the git-a-little-tale wiki!
+
+The purpose of this wiki is to collect useful links to detailed tutorials, games, etc.
+
+# Small tutorial
+http://rogerdudler.github.io/git-guide/
+
+# Detailed tutorials
+https://www.atlassian.com/git/tutorials/
+http://think-like-a-git.net/
+
+# Free Books
+Pro git http://git-scm.com/book/en/v2
+
+# Online course
+https://www.codecademy.com/en/courses/learn-git (incomplete)
+
+http://try.github.com
+
+git immersion http://gitimmersion.com/
+
+learn git brancing http://pcottle.github.io/learnGitBranching/
+
+testing commands https://github.com/git-game/git-game
+
+# Video
+Git For Ages 4 And Up  https://www.youtube.com/watch?v=1ffBJ4sVUb4 
+
+Linus talking about git https://www.youtube.com/watch?v=idLyobOhtO4
+
+# git cheat sheets
+https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf
+http://zrusin.blogspot.gr/2007/09/git-cheat-sheet.html ![](http://byte.kde.org/~zrusin/git/git-cheat-sheet-medium.png)
