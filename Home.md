@@ -20,9 +20,12 @@ http://try.github.com
 
 git immersion http://gitimmersion.com/
 
+# Games
 learn git brancing http://pcottle.github.io/learnGitBranching/
 
-testing commands https://github.com/git-game/git-game
+git game https://github.com/git-game/git-game
+
+git game v2 https://github.com/git-game/git-game-v2
 
 # Video
 Git For Ages 4 And Up  https://www.youtube.com/watch?v=1ffBJ4sVUb4 
