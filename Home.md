@@ -7,6 +7,7 @@ http://rogerdudler.github.io/git-guide/
 
 # Detailed tutorials
 https://www.atlassian.com/git/tutorials/
+
 http://think-like-a-git.net/
 
 # Free Books
@@ -30,4 +31,5 @@ Linus talking about git https://www.youtube.com/watch?v=idLyobOhtO4
 
 # git cheat sheets
 https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf
+
 http://zrusin.blogspot.gr/2007/09/git-cheat-sheet.html ![](http://byte.kde.org/~zrusin/git/git-cheat-sheet-medium.png)
