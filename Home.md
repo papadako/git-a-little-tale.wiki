@@ -32,6 +32,9 @@ Git For Ages 4 And Up  https://www.youtube.com/watch?v=1ffBJ4sVUb4
 
 Linus talking about git https://www.youtube.com/watch?v=idLyobOhtO4
 
+#Comparison between github, bitbucket and gitlab
+http://technologyconversations.com/2015/10/16/github-vs-gitlabs-vs-bitbucket-server-formerly-stash/
+
 # git cheat sheets
 https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf
 
