@@ -10,6 +10,8 @@ https://www.atlassian.com/git/tutorials/
 
 http://think-like-a-git.net/
 
+http://gitready.com/
+
 # Free Books
 Pro git http://git-scm.com/book/en/v2
 
