@@ -22,6 +22,12 @@ http://try.github.com
 
 git immersion http://gitimmersion.com/
 
+# Clients
+
+* Git client (https://git-scm.com/)
+* SmartGIT (http://www.syntevo.com/smartgit/)
+* SourceTree (https://www.atlassian.com/software/sourcetree/overview/)
+
 # Games
 learn git brancing http://pcottle.github.io/learnGitBranching/
 
